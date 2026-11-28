@@ -1,0 +1,4 @@
+2026-11-28 11:24:48,527 | INFO | __main__ | CLI command invoked: peak | arguments={'data': 'data/processed/traffic_features.csv', 'command': 'peak'}
+2026-11-28 11:24:53,271 | INFO | __main__ | CLI command invoked: weekend | arguments={'data': 'data/processed/traffic_features.csv', 'command': 'weekend'}
+2026-11-28 11:24:58,520 | INFO | __main__ | CLI command invoked: recommend | arguments={'data': 'data/processed/traffic_features.csv', 'command': 'recommend'}
+2026-11-28 11:29:31,499 | INFO | __main__ | CLI command invoked: date | arguments={'data': '/mnt/data/smart-city-traffic-capstone/data/processed/traffic_features.csv', 'command': 'date', 'date': '2017-01-01'}

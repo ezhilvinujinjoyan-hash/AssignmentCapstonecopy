@@ -1,0 +1,9 @@
+2026-11-28 11:21:34,311 | INFO | __main__ | Raw dataset loaded successfully: 48204 rows x 9 columns
+2026-11-28 11:21:34,397 | INFO | __main__ | Converted 48143 blank holiday entries to 'None' (ordinary days)
+2026-11-28 11:21:34,439 | WARNING | __main__ | Dropped 17 exact duplicate rows
+2026-11-28 11:21:34,447 | WARNING | __main__ | Imputed 10 invalid values in temp using monthly median where applicable
+2026-11-28 11:21:34,461 | WARNING | __main__ | Replaced 1 impossible rainfall spikes (>9000 mm/hour) with monthly medians
+2026-11-28 11:21:34,463 | WARNING | __main__ | Capped 48 upper-tail outliers in rain_1h at the 99.9th percentile
+2026-11-28 11:21:34,464 | WARNING | __main__ | Capped 49 upper-tail outliers in snow_1h at the 99.9th percentile
+2026-11-28 11:21:34,464 | INFO | __main__ | Cleaning complete: 48187 rows remain (started with 48204)
+2026-11-28 11:21:34,686 | INFO | __main__ | Saved cleaned dataset to data/processed/traffic_clean.csv (48187 rows x 9 columns)

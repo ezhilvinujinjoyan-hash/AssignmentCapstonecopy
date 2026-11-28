@@ -1,0 +1,30 @@
+{
+  "overall_status": "ALERT",
+  "checks": {
+    "temp": {
+      "reference_mean": 281.2603285118393,
+      "current_mean": 292.56405749273557,
+      "relative_mean_shift": 0.040189560471128656,
+      "status": "PASS"
+    },
+    "rain_1h": {
+      "reference_mean": 0.12207483346130699,
+      "current_mean": 0.20089456205894562,
+      "relative_mean_shift": 0.645667298632475,
+      "status": "ALERT"
+    },
+    "clouds_all": {
+      "reference_mean": 49.36545126278872,
+      "current_mean": 42.63926940639269,
+      "relative_mean_shift": 0.13625281819979868,
+      "status": "PASS"
+    },
+    "traffic_volume": {
+      "reference_mean": 3259.618133521489,
+      "current_mean": 3356.360107928601,
+      "relative_mean_shift": 0.02967892877150244,
+      "status": "PASS"
+    }
+  },
+  "note": "Illustrative historical-window drift simulation; not a live production monitor."
+}

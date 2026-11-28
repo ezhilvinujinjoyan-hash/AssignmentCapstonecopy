@@ -1,0 +1,6 @@
+model_name,version,task,metric_summary,artifact
+Ridge Regression,v1.0.0,traffic-volume regression,MAE=824.62; R2=0.715,ridge_regression.joblib
+Random Forest Regression,v1.0.0,traffic-volume regression,MAE=286.96; R2=0.930,randomforest_regression.joblib
+Logistic Regression,v1.0.0,proxy-risk classification,F1=0.838; AUC=0.990,logisticregression_classification.joblib
+Random Forest Classifier,v1.0.0,proxy-risk classification,F1=0.920; AUC=0.994,randomforest_classification.joblib
+MLP Neural Network,v1.0.0,traffic-volume regression,MAE=323.22; R2=0.922,mlp_neural_network_regression.joblib
